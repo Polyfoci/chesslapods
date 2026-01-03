@@ -1,0 +1,8 @@
+*.gif
+*.mp3
+*.mp4
+*.wav
+.DS_Store
+__pycache__/
+Outputs/
+.venv/

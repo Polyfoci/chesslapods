@@ -1,0 +1,6 @@
+python-chess
+numpy
+pygame
+soundfile
+sounddevice
+imageio
